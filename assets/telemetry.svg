@@ -52,7 +52,7 @@
       <circle cx="8" cy="8" r="3.1"/>
       <path d="M0 8h4.9M11.1 8H16"/>
     </g>
-    <text x="24" y="62" class="text" font-size="29" font-weight="800" letter-spacing="-0.6">249</text>
+    <text x="24" y="62" class="text" font-size="29" font-weight="800" letter-spacing="-0.6">250</text>
     <text x="24" y="82" class="mono muted" font-size="8.2" font-weight="700" letter-spacing="1.35">COMMITS · YTD</text>
     <circle cx="26.5" cy="95.5" r="2.1" class="pulse" fill="#10B981"/>
     <text x="33" y="98" class="mono faint" font-size="7.1" letter-spacing="0.55">PUBLIC · AUTO-SYNCED</text>
