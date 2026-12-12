@@ -60,7 +60,9 @@
 <h2 align="center"><samp>&gt;_ IMPACT_SNAPSHOT</samp></h2>
 
 <p align="center">
-  <img src="./assets/impact.svg" width="100%" alt="Impact snapshot: up to 70% efficiency gains, 99.9% production uptime, 20+ AI deployments, and 5+ years across AI systems engineering, solution architecture, and applied ML." />
+  <a href="https://github.com/RauhanAhmed">
+    <img src="./assets/impact.svg" width="100%" alt="Impact snapshot: up to 70% efficiency gains, 99.9% production uptime, 20+ AI deployments, and 5+ years across AI systems engineering, solution architecture, and applied ML." />
+  </a>
 </p>
 
 <h2 align="center"><samp>&gt;_ SELECTED_WORK</samp></h2>
