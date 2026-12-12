@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-labelledby="telemetryTitle telemetryDesc">
   <title id="telemetryTitle">Rauhan Ahmed — Live Engineering Telemetry</title>
-  <desc id="telemetryDesc">Live GitHub commits and stars, 7,000+ PyPI downloads, and a number one global AI competition rank.</desc>
+  <desc id="telemetryDesc">Live GitHub commits, stars across public repositories, 7,000+ open-source downloads, and a number one global AI competition rank.</desc>
+
+  <defs>
+    <linearGradient id="telemetryAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF2B5F"/>
+      <stop offset="0.5" stop-color="#FF5A1F"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
 
   <style>
     svg {
@@ -43,6 +51,8 @@
     }
   </style>
 
+  <rect x="0" y="0" width="900" height="2" fill="url(#telemetryAccent)"/>
+
   <!-- 01 · Commits -->
   <g>
     <rect x="6" y="4" width="210" height="112" rx="14" class="card-fill"/>
@@ -69,7 +79,7 @@
     <text x="250" y="98" class="mono faint" font-size="7.1" letter-spacing="0.55">ACROSS {{TOTAL_REPOS}} PUBLIC REPOS</text>
   </g>
 
-  <!-- 03 · PyPI -->
+  <!-- 03 · Open-source reach -->
   <g>
     <rect x="458" y="4" width="210" height="112" rx="14" class="card-fill"/>
     <rect x="458.5" y="4.5" width="209" height="111" rx="13.5" fill="none" class="frame"/>
@@ -79,11 +89,11 @@
       <path d="M2 12.5V15h12v-2.5"/>
     </g>
     <text x="476" y="62" class="text" font-size="29" font-weight="800" letter-spacing="-0.6">7,000+</text>
-    <text x="476" y="82" class="mono muted" font-size="8.2" font-weight="700" letter-spacing="1.35">PYPI DOWNLOADS</text>
-    <text x="476" y="98" class="mono faint" font-size="7.1" letter-spacing="0.55">ALL-TIME · GLOBAL</text>
+    <text x="476" y="82" class="mono muted" font-size="8.2" font-weight="700" letter-spacing="1.35">OPEN-SOURCE DOWNLOADS</text>
+    <text x="476" y="98" class="mono faint" font-size="7.1" letter-spacing="0.55">PYPI · ALL-TIME · GLOBAL</text>
   </g>
 
-  <!-- 04 · Rocket Capital -->
+  <!-- 04 · Global rank -->
   <g>
     <rect x="684" y="4" width="210" height="112" rx="14" class="card-fill"/>
     <rect x="684.5" y="4.5" width="209" height="111" rx="13.5" fill="none" class="frame"/>
@@ -93,7 +103,7 @@
       <path d="M5 3H2.5v1.5A2.5 2.5 0 0 0 5 7M11 3h2.5v1.5A2.5 2.5 0 0 1 11 7M8 7.2V11M5.5 14h5M6.5 14v-2h3v2"/>
     </g>
     <text x="702" y="62" class="text" font-size="29" font-weight="800" letter-spacing="-0.6"><tspan fill="#58A6FF">#1</tspan><tspan class="muted" font-size="15" font-weight="700" dx="3"> / 5,000+</tspan></text>
-    <text x="702" y="82" class="mono muted" font-size="8.2" font-weight="700" letter-spacing="1.35">ROCKET CAPITAL AI</text>
-    <text x="702" y="98" class="mono faint" font-size="7.1" letter-spacing="0.55">GLOBAL AI CHALLENGE</text>
+    <text x="702" y="82" class="mono muted" font-size="8.2" font-weight="700" letter-spacing="1.35">GLOBAL AI RANK</text>
+    <text x="702" y="98" class="mono faint" font-size="7.1" letter-spacing="0.55">5,000+ PARTICIPANTS</text>
   </g>
 </svg>

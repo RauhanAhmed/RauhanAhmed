@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://rauhanahmed.in">
-  <img src="./assets/hero.svg" width="100%" alt="Rauhan Ahmed Siddiqui — AI Systems Engineer. Official LangChain ecosystem contributor. Building AI systems that solve real business problems, not just demos." />
+  <img src="./assets/hero.svg" width="100%" alt="Rauhan Ahmed Siddiqui — AI Systems Engineer building agentic AI, enterprise retrieval, computer vision, and production ML systems." />
 </a>
 
 <p>
@@ -15,67 +15,110 @@
 </p>
 
 <a href="https://github.com/RauhanAhmed">
-  <img src="./assets/telemetry.svg" width="100%" alt="Live engineering telemetry: public commits this year, GitHub stars, 7,000+ PyPI downloads, and a number one global AI competition rank." />
+  <img src="./assets/telemetry.svg" width="100%" alt="Live engineering telemetry: public commits this year, GitHub stars, 7,000+ open-source downloads, and a number one global AI competition rank." />
 </a>
 
 </div>
 
-<h2 align="center"><samp>&gt;_ FLAGSHIP_OPEN_SOURCE</samp></h2>
+<h2 align="center"><samp>&gt;_ WHAT_I_BUILD</samp></h2>
 
-<div align="center">
-
-<p>
-  <a href="https://github.com/RauhanAhmed/langchain-dynamic-tools-middleware"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repository" /></a>
-  &nbsp;
-  <a href="https://pypi.org/project/langchain-dynamic-tools-middleware"><img src="https://img.shields.io/badge/PyPI-Install-3775A9?style=for-the-badge&amp;logo=pypi&amp;logoColor=white" alt="Install the package from PyPI" /></a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/LangChain-Official_Ecosystem-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="Official LangChain ecosystem" />
+<p align="center">
+  I design and ship AI systems end to end — from agent architecture and retrieval quality to real-time inference and production rollout.
 </p>
-
-<h3>langchain-dynamic-tools-middleware</h3>
-
-<p><b>Official LangChain Ecosystem package · local Rust-accelerated hybrid retrieval for dynamic tool selection</b></p>
-
-</div>
-
-> **Give your agent 100 tools. Pay for 4. Keep every point of accuracy.**
->
-> An open-source middleware for LangChain agents that retrieves only the most relevant tools for each request — using local hybrid search instead of another LLM call. Recognized and listed in the official **LangChain Ecosystem**.
-
-<a href="https://github.com/RauhanAhmed/langchain-dynamic-tools-middleware">
-  <img src="./assets/benchmark.svg" width="100%" alt="Benchmark with 100 tools: 80.5% fewer prompt tokens, 108ms selection latency and 122x faster than LangChain's LLM tool selector, 0% accuracy loss at 69.7% BFCL versus 69.3% baseline, and $0 additional API cost." />
-</a>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <sub><b>THE PROBLEM</b></sub>
-      <p>As agents move from demos to production, tool inventories grow to dozens or hundreds of APIs, databases, CRMs, and internal systems. Sending every tool schema on every turn inflates token costs, adds latency, and causes tool confusion.</p>
+      <sub><samp>01 · AGENTIC SYSTEMS</samp></sub>
+      <h4>Multi-agent orchestration &amp; tool use</h4>
+      <p>LangGraph, CrewAI, LangChain, and FastMCP workflows that turn complex business processes into reliable, production-ready agents.</p>
+      <sub><b>SIGNALS</b> · LangGraph · CrewAI · FastMCP · Google ADK</sub>
     </td>
     <td width="50%" valign="top">
-      <sub><b>THE SOLUTION</b></sub>
-      <p>Local hybrid retrieval over tool definitions using Alibaba's Rust-based <code>zvec</code> engine. No extra model calls, no additional API cost, and no accuracy trade-off.</p>
+      <sub><samp>02 · RETRIEVAL &amp; SEARCH</samp></sub>
+      <h4>Enterprise RAG that holds up</h4>
+      <p>Hybrid search, re-ranking, contextual retrieval, and vector databases tuned for precision, latency, and cost.</p>
+      <sub><b>SIGNALS</b> · Qdrant · Pinecone · Hybrid Search · Re-ranking</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><samp>03 · COMPUTER VISION</samp></sub>
+      <h4>Real-time visual intelligence</h4>
+      <p>Diffusion inpainting, keypoint tracking, super-resolution, and OpenCV pipelines built for production inference.</p>
+      <sub><b>SIGNALS</b> · Diffusers · Stable Diffusion · MediaPipe · OpenCV</sub>
+    </td>
+    <td width="50%" valign="top">
+      <sub><samp>04 · PRODUCTION MLOPS</samp></sub>
+      <h4>Systems that stay reliable</h4>
+      <p>FastAPI services on AWS, GCP, and Azure with the latency, cost, and uptime discipline production AI demands.</p>
+      <sub><b>SIGNALS</b> · Bedrock · Vertex AI · Docker · MLflow</sub>
     </td>
   </tr>
 </table>
 
-- **Dense embeddings — `MiniLM`:** semantic intent matching across diverse agent workflows.
-- **Sparse embeddings — `SPLADE`:** exact matching for specialized tool names, database schemas, and parameters.
-- **Fusion — `Reciprocal Rank Fusion (RRF)`:** fuses both signals into a high-precision shortlist with zero model calls.
-- **Result:** the agent sees only the **4 most relevant tools out of 100** while scoring `69.7% BFCL` vs a `69.3%` baseline.
+<h2 align="center"><samp>&gt;_ IMPACT_SNAPSHOT</samp></h2>
 
 <p align="center">
-  <a href="https://github.com/RauhanAhmed/langchain-dynamic-tools-middleware"><b>Explore the repository&nbsp;→</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://pypi.org/project/langchain-dynamic-tools-middleware"><b>Install from PyPI&nbsp;→</b></a>
+  <img src="./assets/impact.svg" width="100%" alt="Impact snapshot: up to 70% efficiency gains, 99.9% production uptime, 20+ AI deployments, and 5+ years across AI systems engineering, solution architecture, and applied ML." />
 </p>
 
-<h2 align="center"><samp>&gt;_ FEATURED_SYSTEMS</samp></h2>
+<h2 align="center"><samp>&gt;_ SELECTED_WORK</samp></h2>
+
+<p align="center"><sub>Open-source infrastructure, production agents, and applied AI systems across retrieval, vision, finance, and multimodal orchestration.</sub></p>
+
+<table width="100%">
+  <tr>
+    <td width="62%" valign="top">
+      <sub><samp>01 · OPEN-SOURCE INFRASTRUCTURE</samp></sub>
+      <h3><a href="https://github.com/RauhanAhmed/langchain-dynamic-tools-middleware">langchain-dynamic-tools-middleware</a></h3>
+      <p><b>Official LangChain Ecosystem package · local hybrid retrieval for dynamic tool selection</b></p>
+      <p>Give your agent 100 tools. Pay for 4. Keep every point of accuracy. Local hybrid search over tool definitions replaces another LLM call — no extra API cost, no accuracy trade-off.</p>
+      <p><sub>Dense MiniLM · Sparse SPLADE · Reciprocal Rank Fusion · Rust zvec</sub></p>
+      <p>
+        <a href="https://github.com/RauhanAhmed/langchain-dynamic-tools-middleware"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repository" /></a>
+        &nbsp;
+        <a href="https://pypi.org/project/langchain-dynamic-tools-middleware"><img src="https://img.shields.io/badge/PyPI-Install-3775A9?style=for-the-badge&amp;logo=pypi&amp;logoColor=white" alt="Install the package from PyPI" /></a>
+        &nbsp;
+        <img src="https://img.shields.io/badge/LangChain-Official_Ecosystem-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="Official LangChain ecosystem" />
+      </p>
+      <p>
+        <a href="https://github.com/RauhanAhmed/langchain-dynamic-tools-middleware"><b>Explore the repository&nbsp;→</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://pypi.org/project/langchain-dynamic-tools-middleware"><b>Install from PyPI&nbsp;→</b></a>
+      </p>
+    </td>
+    <td width="38%" valign="top">
+      <div align="center">
+        <sub><b>BENCHMARK · 100 TOOLS</b></sub>
+      </div>
+      <div align="center">
+        <h3>80.5%</h3>
+        <sub>FEWER PROMPT TOKENS</sub>
+      </div>
+      <div align="center">
+        <h3>122×</h3>
+        <sub>FASTER SELECTION</sub>
+      </div>
+      <div align="center">
+        <h3>0%</h3>
+        <sub>ACCURACY LOSS</sub>
+      </div>
+      <div align="center">
+        <h3>$0</h3>
+        <sub>EXTRA API COST</sub>
+      </div>
+      <div align="center">
+        <sub>69.7% BFCL vs 69.3% baseline</sub>
+      </div>
+    </td>
+  </tr>
+</table>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <sub><samp>01 · GENERATIVE AI / COMPUTER VISION</samp></sub>
+      <sub><samp>02 · GENERATIVE AI / COMPUTER VISION</samp></sub>
       <h3><a href="https://github.com/RauhanAhmed/GemFit">GemFit</a></h3>
       <p>AI virtual jewelry and fashion try-on platform combining diffusion inpainting with facial and hand keypoint tracking, OpenCV spatial alignment, and memory optimization for photorealistic real-time fitting.</p>
       <sub>REAL-TIME FITTING · DIFFUSION INPAINTING · SPATIAL ALIGNMENT</sub>
@@ -87,7 +130,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <sub><samp>02 · MULTI-AGENT / QUANTITATIVE FINANCE</samp></sub>
+      <sub><samp>03 · MULTI-AGENT / QUANTITATIVE FINANCE</samp></sub>
       <h3><a href="https://github.com/RauhanAhmed">Autonomous Financial Intelligence Analyst</a></h3>
       <p>Autonomous multi-modal financial agent using Google Gemini and Agno orchestration to ingest live market feeds, run natural-language analytical queries, and generate investment dossiers.</p>
       <sub>LIVE MARKET DATA · NL ANALYTICS · INVESTMENT DOSSIERS</sub>
@@ -100,7 +143,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub><samp>03 · COMPUTER VISION / GANS</samp></sub>
+      <sub><samp>04 · COMPUTER VISION / GANS</samp></sub>
       <h3><a href="https://github.com/RauhanAhmed/HyperRez">HyperRez</a></h3>
       <p>Open-source super-resolution library delivering image enhancement and facial feature restoration in three lines of code — published on PyPI with <b>7,000+ global downloads</b>.</p>
       <sub>THREE-LINE API · FACE RESTORATION · PUBLISHED PACKAGE</sub>
@@ -112,7 +155,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <sub><samp>04 · AGENTIC ORCHESTRATION / MULTIMODAL</samp></sub>
+      <sub><samp>05 · AGENTIC ORCHESTRATION / MULTIMODAL</samp></sub>
       <h3><a href="https://github.com/RauhanAhmed/ConversAI">ConversAI</a></h3>
       <p>End-to-end conversational agent framework managing multi-source extraction from PDFs, video feeds, and web URLs through semantic reasoning to automated action dispatch.</p>
       <sub>MULTIMODAL INGESTION · SEMANTIC REASONING · ACTION DISPATCH</sub>
@@ -125,19 +168,24 @@
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/RauhanAhmed?tab=repositories"><b>Explore all repositories&nbsp;→</b></a>
+</p>
+
 <h2 align="center"><samp>&gt;_ ENGINEERING_PROFILE</samp></h2>
 
-I build production AI systems where reliability, latency, and cost are part of the product spec — not afterthoughts. Over 5+ years I have shipped 20+ AI deployments across startups, enterprises, and global consulting, spanning agentic workflows, enterprise RAG, real-time computer vision, and cloud MLOps. The through-line is turning ambiguous AI ideas into measurable outcomes: up to 70% efficiency gains, 99.9% uptime, and open-source tools used by thousands of developers.
+I build production AI systems where reliability, latency, and cost are part of the product spec — not afterthoughts. Over 5+ years I have shipped 20+ AI deployments across startups, enterprises, and global consulting, spanning agentic workflows, enterprise RAG, real-time computer vision, and cloud MLOps. The through-line is turning ambiguous AI ideas into measurable outcomes: up to 70% efficiency gains, 99.9% uptime, and open-source tools with 7,000+ downloads.
 
 | Signal | Evidence |
 | :--- | :--- |
-| **Ecosystem contributor** | Official **LangChain Ecosystem** · `langchain-dynamic-tools-middleware` · 80.5% token reduction, 122× faster selection |
+| **Domains** | Agentic AI · Enterprise RAG · Computer Vision · Production MLOps |
+| **Open-source ecosystem** | Official **LangChain Ecosystem** contributor · tool-selection middleware with 80.5% token reduction and 122× faster retrieval |
 | **Production experience** | **5+ years** across AI systems engineering, solution architecture, and applied ML |
 | **Platforms delivered** | **20+ AI deployments** for startups, enterprises, and global consulting engagements |
-| **Operational impact** | Up to **70% efficiency gain** across automated review, agentic workflows, and insight generation |
+| **Operational impact** | Up to **70% efficiency gain** across production AI workflows |
 | **System reliability** | **99.9% production uptime** on high-throughput FastAPI, AWS Bedrock, and GCP Vertex AI |
 | **Global AI competitions** | **1st place** — Rocket Capital Global AI Quantitative Forecasting (5,000+ participants) |
-| **Open-source reach** | **7,000+ global downloads** of published super-resolution Python packages |
+| **Open-source reach** | **7,000+ downloads** of published Python packages |
 
 <h2 align="center"><samp>&gt;_ CORE_STACK</samp></h2>
 
