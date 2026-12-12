@@ -27,7 +27,7 @@
 <p>
   <a href="https://github.com/RauhanAhmed/langchain-dynamic-tools-middleware"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repository" /></a>
   &nbsp;
-  <a href="https://pypi.org/project/langchain-dynamic-tools-middleware"><img src="https://img.shields.io/badge/PyPI-langchain--dynamic--tools--middleware-3775A9?style=for-the-badge&amp;logo=pypi&amp;logoColor=white" alt="PyPI package" /></a>
+  <a href="https://pypi.org/project/langchain-dynamic-tools-middleware"><img src="https://img.shields.io/badge/PyPI-Install-3775A9?style=for-the-badge&amp;logo=pypi&amp;logoColor=white" alt="Install the package from PyPI" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/LangChain-Official_Ecosystem-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="Official LangChain ecosystem" />
 </p>
